@@ -345,6 +345,33 @@ exit: 0
       "totalTokens": 12307
     },
     {
+      "agent": "acai",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 300,
+      "inputTokens": 1700,
+      "metadata": {
+        "lastActivity": "2025-12-31T15:30:00.000Z"
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 300,
+          "cost": 0.4,
+          "inputTokens": 1700,
+          "modelName": "anthropic:claude-sonnet-4-20250514",
+          "outputTokens": 350,
+          "storedCost": 0.4
+        }
+      ],
+      "modelsUsed": [
+        "anthropic:claude-sonnet-4-20250514"
+      ],
+      "outputTokens": 350,
+      "period": "beta",
+      "totalCost": 0.4,
+      "totalTokens": 2400
+    },
+    {
       "agent": "copilot",
       "cacheCreationTokens": 200,
       "cacheReadTokens": 800,
@@ -1708,6 +1735,33 @@ exit: 0
       "totalTokens": 3990
     },
     {
+      "agent": "cake",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 500,
+      "inputTokens": 1500,
+      "metadata": {
+        "lastActivity": "2025-12-31T15:30:00.000Z",
+        "messageCount": 4
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 500,
+          "cost": 0.00355,
+          "inputTokens": 1500,
+          "modelName": "claude-haiku-4-5-20251001",
+          "outputTokens": 300
+        }
+      ],
+      "modelsUsed": [
+        "claude-haiku-4-5-20251001"
+      ],
+      "outputTokens": 300,
+      "period": "alpha",
+      "totalCost": 0.00355,
+      "totalTokens": 2400
+    },
+    {
       "agent": "zcode",
       "cacheCreationTokens": 0,
       "cacheReadTokens": 600,
@@ -2331,6 +2385,43 @@ exit: 0
       "period": "s-blank-dir",
       "totalCost": 0.00131,
       "totalTokens": 920
+    },
+    {
+      "agent": "cake",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "inputTokens": 700,
+      "metadata": {
+        "lastActivity": "2026-01-01T18:00:00.000Z",
+        "messageCount": 3
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0013,
+          "inputTokens": 400,
+          "modelName": "gpt-5",
+          "outputTokens": 80
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "cake-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "gpt-5",
+        "cake-mystery-1"
+      ],
+      "outputTokens": 150,
+      "period": "beta",
+      "totalCost": 0.0013,
+      "totalTokens": 850
     },
     {
       "agent": "zcode",
@@ -2974,6 +3065,33 @@ exit: 0
       "totalTokens": 345
     },
     {
+      "agent": "acai",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "inputTokens": 300,
+      "metadata": {
+        "lastActivity": "2026-01-01T12:00:00.000Z"
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "acai-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "acai-mystery-1"
+      ],
+      "outputTokens": 70,
+      "period": "gamma",
+      "totalCost": 0,
+      "totalTokens": 370
+    },
+    {
       "agent": "droid",
       "cacheCreationTokens": 20,
       "cacheReadTokens": 500,
@@ -3130,17 +3248,19 @@ exit: 0
   ],
   "totals": {
     "cacheCreationTokens": 9001,
-    "cacheReadTokens": 568414,
-    "inputTokens": 871119,
-    "outputTokens": 31213,
-    "totalCost": 15.016174800000002,
-    "totalTokens": 1485779,
+    "cacheReadTokens": 569214,
+    "inputTokens": 875319,
+    "outputTokens": 32083,
+    "totalCost": 15.421024800000001,
+    "totalTokens": 1491799,
     "unpricedModels": [
       "GLM-5.3",
       "[openclaw] openclaw-mystery-1",
       "[pi] pi-mystery-1",
+      "acai-mystery-1",
       "amp-mystery-1",
       "antigravity-mystery-1",
+      "cake-mystery-1",
       "claude-sonnet-4-20250514",
       "cline-mystery-1",
       "codebuff-mystery-1",

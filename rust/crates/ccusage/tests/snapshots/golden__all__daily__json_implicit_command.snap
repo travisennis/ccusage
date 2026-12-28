@@ -203,12 +203,14 @@ exit: 0
     {
       "agent": "all",
       "cacheCreationTokens": 5850,
-      "cacheReadTokens": 108133,
-      "inputTokens": 55826,
+      "cacheReadTokens": 108533,
+      "inputTokens": 57426,
       "metadata": {
         "agents": [
+          "acai",
           "amp",
           "antigravity",
+          "cake",
           "claude",
           "cline",
           "codebuff",
@@ -232,11 +234,11 @@ exit: 0
       "modelBreakdowns": [
         {
           "cacheCreationTokens": 2700,
-          "cacheReadTokens": 32900,
-          "cost": 2.783528,
-          "inputTokens": 11101,
+          "cacheReadTokens": 33100,
+          "cost": 2.7904880000000003,
+          "inputTokens": 11901,
           "modelName": "claude-sonnet-4-20250514",
-          "outputTokens": 2325,
+          "outputTokens": 2575,
           "storedCost": 2.75
         },
         {
@@ -269,6 +271,15 @@ exit: 0
         },
         {
           "cacheCreationTokens": 0,
+          "cacheReadTokens": 2650,
+          "cost": 0.29371312499999996,
+          "inputTokens": 21498,
+          "modelName": "gpt-5",
+          "outputTokens": 2769,
+          "storedCost": 0.27
+        },
+        {
+          "cacheCreationTokens": 0,
           "cacheReadTokens": 0,
           "cost": 0.1,
           "inputTokens": 33,
@@ -285,15 +296,6 @@ exit: 0
           "modelName": "[pi] claude-sonnet-4-20250514",
           "outputTokens": 360,
           "storedCost": 0.07
-        },
-        {
-          "cacheCreationTokens": 0,
-          "cacheReadTokens": 2450,
-          "cost": 0.043713125000000005,
-          "inputTokens": 20698,
-          "modelName": "gpt-5",
-          "outputTokens": 2519,
-          "storedCost": 0.02
         },
         {
           "cacheCreationTokens": 0,
@@ -476,20 +478,22 @@ exit: 0
         "qwen3-coder-plus",
         "unknown"
       ],
-      "outputTokens": 10170,
+      "outputTokens": 10670,
       "period": "2025-12-30",
-      "totalCost": 5.686182425000002,
-      "totalTokens": 180409
+      "totalCost": 5.943142425000002,
+      "totalTokens": 183009
     },
     {
       "agent": "all",
       "cacheCreationTokens": 6111,
-      "cacheReadTokens": 186066,
-      "inputTokens": 65234,
+      "cacheReadTokens": 186866,
+      "inputTokens": 68434,
       "metadata": {
         "agents": [
+          "acai",
           "amp",
           "antigravity",
+          "cake",
           "claude",
           "cline",
           "codebuff",
@@ -513,11 +517,11 @@ exit: 0
       "modelBreakdowns": [
         {
           "cacheCreationTokens": 1020,
-          "cacheReadTokens": 35750,
-          "cost": 4.02359,
-          "inputTokens": 6580,
+          "cacheReadTokens": 36250,
+          "cost": 4.02714,
+          "inputTokens": 8080,
           "modelName": "claude-haiku-4-5-20251001",
-          "outputTokens": 2616,
+          "outputTokens": 2916,
           "storedCost": 4.007
         },
         {
@@ -537,6 +541,15 @@ exit: 0
           "modelName": "anthropic/claude-sonnet-4",
           "outputTokens": 400,
           "storedCost": 2.0
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 300,
+          "cost": 0.4,
+          "inputTokens": 1700,
+          "modelName": "anthropic:claude-sonnet-4-20250514",
+          "outputTokens": 350,
+          "storedCost": 0.4
         },
         {
           "cacheCreationTokens": 200,
@@ -862,6 +875,7 @@ exit: 0
         "[pi] claude-haiku-4-5-20251001",
         "[pi] claude-sonnet-4-20250514",
         "anthropic/claude-sonnet-4",
+        "anthropic:claude-sonnet-4-20250514",
         "claude-haiku-4-5-20251001",
         "claude-opus-4-20250514",
         "claude-sonnet-4-20250514",
@@ -891,20 +905,22 @@ exit: 0
         "qwen3-coder-plus",
         "unknown"
       ],
-      "outputTokens": 18184,
+      "outputTokens": 18834,
       "period": "2025-12-31",
-      "totalCost": 11.649503684999999,
-      "totalTokens": 277798
+      "totalCost": 12.053053685,
+      "totalTokens": 282598
     },
     {
       "agent": "all",
       "cacheCreationTokens": 2890,
       "cacheReadTokens": 482428,
-      "inputTokens": 1004815,
+      "inputTokens": 1005815,
       "metadata": {
         "agents": [
+          "acai",
           "amp",
           "antigravity",
+          "cake",
           "claude",
           "cline",
           "codebuff",
@@ -966,10 +982,10 @@ exit: 0
         {
           "cacheCreationTokens": 300,
           "cacheReadTokens": 12355,
-          "cost": 0.266416875,
-          "inputTokens": 5160,
+          "cost": 0.267716875,
+          "inputTokens": 5560,
           "modelName": "gpt-5",
-          "outputTokens": 1171,
+          "outputTokens": 1251,
           "storedCost": 0.25,
           "tierBreakdowns": [
             {
@@ -982,8 +998,8 @@ exit: 0
             {
               "cacheCreationTokens": 300,
               "cacheReadTokens": 12345,
-              "inputTokens": 4960,
-              "outputTokens": 1150,
+              "inputTokens": 5360,
+              "outputTokens": 1230,
               "tier": "unknown"
             }
           ]
@@ -1239,6 +1255,15 @@ exit: 0
           "cost": 0.0,
           "inputTokens": 300,
           "missingPricing": true,
+          "modelName": "acai-mystery-1",
+          "outputTokens": 70
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
           "modelName": "amp-mystery-1",
           "outputTokens": 70
         },
@@ -1249,6 +1274,15 @@ exit: 0
           "inputTokens": 300,
           "missingPricing": true,
           "modelName": "antigravity-mystery-1",
+          "outputTokens": 70
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "cake-mystery-1",
           "outputTokens": 70
         },
         {
@@ -1405,9 +1439,11 @@ exit: 0
         "[pi] claude-sonnet-4-20250514",
         "[pi] gpt-5",
         "[pi] pi-mystery-1",
+        "acai-mystery-1",
         "amp-mystery-1",
         "anthropic/claude-sonnet-4.5",
         "antigravity-mystery-1",
+        "cake-mystery-1",
         "claude-haiku-4-5-20251001",
         "claude-opus-4-20250514",
         "claude-opus-5",
@@ -1447,20 +1483,22 @@ exit: 0
         "unknown",
         "zcode-mystery-1"
       ],
-      "outputTokens": 14793,
+      "outputTokens": 15013,
       "period": "2026-01-01",
-      "totalCost": 3.594967315,
-      "totalTokens": 1508705
+      "totalCost": 3.596267315,
+      "totalTokens": 1509925
     },
     {
       "agent": "all",
       "cacheCreationTokens": 1650,
-      "cacheReadTokens": 528580,
-      "inputTokens": 126958,
+      "cacheReadTokens": 528780,
+      "inputTokens": 128358,
       "metadata": {
         "agents": [
+          "acai",
           "amp",
           "antigravity",
+          "cake",
           "claude",
           "cline",
           "codebuff",
@@ -1484,11 +1522,11 @@ exit: 0
       "modelBreakdowns": [
         {
           "cacheCreationTokens": 50,
-          "cacheReadTokens": 8550,
-          "cost": 1.329575,
-          "inputTokens": 2300,
+          "cacheReadTokens": 8650,
+          "cost": 1.355225,
+          "inputTokens": 3000,
           "modelName": "claude-opus-4-20250514",
-          "outputTokens": 1010,
+          "outputTokens": 1190,
           "storedCost": 1.25
         },
         {
@@ -1618,6 +1656,14 @@ exit: 0
           "inputTokens": 800,
           "modelName": "kimi-for-coding",
           "outputTokens": 300
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 100,
+          "cost": 0.0017100000000000001,
+          "inputTokens": 700,
+          "modelName": "anthropic/claude-haiku-4-5-20251001",
+          "outputTokens": 180
         },
         {
           "cacheCreationTokens": 0,
@@ -1768,6 +1814,7 @@ exit: 0
         "[pi] claude-sonnet-4-20250514",
         "[pi] gpt-5",
         "amp-mystery-1",
+        "anthropic/claude-haiku-4-5-20251001",
         "anthropic/claude-sonnet-4",
         "anthropic/claude-sonnet-4.5",
         "claude-haiku-4-5-20251001",
@@ -1795,10 +1842,10 @@ exit: 0
         "openai/gpt-5",
         "unknown"
       ],
-      "outputTokens": 9000,
+      "outputTokens": 9360,
       "period": "2026-01-02",
-      "totalCost": 3.2359459499999996,
-      "totalTokens": 669220
+      "totalCost": 3.26330595,
+      "totalTokens": 671220
     },
     {
       "agent": "all",
@@ -1831,20 +1878,22 @@ exit: 0
   ],
   "totals": {
     "cacheCreationTokens": 17765,
-    "cacheReadTokens": 1308300,
-    "inputTokens": 1261327,
-    "outputTokens": 54314,
-    "totalCost": 28.000890625000004,
-    "totalTokens": 2651180,
+    "cacheReadTokens": 1309700,
+    "inputTokens": 1268527,
+    "outputTokens": 56044,
+    "totalCost": 28.690060625,
+    "totalTokens": 2661800,
     "unpricedModels": [
       "GLM-5.3",
       "[openclaw] openclaw-mystery-1",
       "[openclaw] unknown",
       "[pi] pi-mystery-1",
       "[pi] pi-mystery-2",
+      "acai-mystery-1",
       "amp-mystery-1",
       "antigravity-model-77",
       "antigravity-mystery-1",
+      "cake-mystery-1",
       "claude-sonnet-4-20250514",
       "cline-mystery-1",
       "codebuff-mystery-1",

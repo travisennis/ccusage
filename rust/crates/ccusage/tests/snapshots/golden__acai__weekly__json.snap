@@ -1,0 +1,75 @@
+---
+source: crates/ccusage/tests/golden/mod.rs
+description: COLUMNS=200 ccusage acai weekly --offline --json
+---
+exit: 0
+--- stdout ---
+{
+  "totals": {
+    "cacheCreationTokens": 0,
+    "cacheReadTokens": 600,
+    "inputTokens": 3500,
+    "outputTokens": 850,
+    "totalCost": 0.65171,
+    "totalTokens": 5070,
+    "unpricedModels": [
+      "acai-mystery-1"
+    ]
+  },
+  "weekly": [
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 600,
+      "inputTokens": 3500,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 300,
+          "cost": 0.4,
+          "inputTokens": 1700,
+          "modelName": "anthropic:claude-sonnet-4-20250514",
+          "outputTokens": 350,
+          "storedCost": 0.4
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 200,
+          "cost": 0.25,
+          "inputTokens": 800,
+          "modelName": "gpt-5",
+          "outputTokens": 250,
+          "storedCost": 0.25
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 100,
+          "cost": 0.0017100000000000001,
+          "inputTokens": 700,
+          "modelName": "anthropic/claude-haiku-4-5-20251001",
+          "outputTokens": 180
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "acai-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "gpt-5",
+        "anthropic:claude-sonnet-4-20250514",
+        "acai-mystery-1",
+        "anthropic/claude-haiku-4-5-20251001"
+      ],
+      "outputTokens": 850,
+      "totalCost": 0.65171,
+      "totalTokens": 5070,
+      "week": "2025-12-29"
+    }
+  ]
+}
+
+--- stderr ---

@@ -1,0 +1,56 @@
+---
+source: crates/ccusage/tests/golden/mod.rs
+description: COLUMNS=200 ccusage acai weekly --offline --json --since 20251231 --until 20260101
+---
+exit: 0
+--- stdout ---
+{
+  "totals": {
+    "cacheCreationTokens": 0,
+    "cacheReadTokens": 300,
+    "inputTokens": 2000,
+    "outputTokens": 420,
+    "totalCost": 0.4,
+    "totalTokens": 2770,
+    "unpricedModels": [
+      "acai-mystery-1"
+    ]
+  },
+  "weekly": [
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 300,
+      "inputTokens": 2000,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 300,
+          "cost": 0.4,
+          "inputTokens": 1700,
+          "modelName": "anthropic:claude-sonnet-4-20250514",
+          "outputTokens": 350,
+          "storedCost": 0.4
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "acai-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "anthropic:claude-sonnet-4-20250514",
+        "acai-mystery-1"
+      ],
+      "outputTokens": 420,
+      "totalCost": 0.4,
+      "totalTokens": 2770,
+      "week": "2025-12-29"
+    }
+  ]
+}
+
+--- stderr ---

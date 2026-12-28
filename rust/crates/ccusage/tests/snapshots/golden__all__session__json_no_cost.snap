@@ -816,6 +816,30 @@ exit: 0
       "totalTokens": 5500
     },
     {
+      "agent": "acai",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 300,
+      "inputTokens": 1700,
+      "metadata": {
+        "lastActivity": "2025-12-31T15:30:00.000Z"
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 300,
+          "inputTokens": 1700,
+          "modelName": "anthropic:claude-sonnet-4-20250514",
+          "outputTokens": 350
+        }
+      ],
+      "modelsUsed": [
+        "anthropic:claude-sonnet-4-20250514"
+      ],
+      "outputTokens": 350,
+      "period": "beta",
+      "totalTokens": 2400
+    },
+    {
       "agent": "opencode",
       "cacheCreationTokens": 100,
       "cacheReadTokens": 900,
@@ -951,6 +975,30 @@ exit: 0
       "outputTokens": 529,
       "period": "ses-v2-parent",
       "totalTokens": 4419
+    },
+    {
+      "agent": "acai",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 200,
+      "inputTokens": 800,
+      "metadata": {
+        "lastActivity": "2025-12-30T10:00:00.000Z"
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 200,
+          "inputTokens": 800,
+          "modelName": "gpt-5",
+          "outputTokens": 250
+        }
+      ],
+      "modelsUsed": [
+        "gpt-5"
+      ],
+      "outputTokens": 250,
+      "period": "alpha",
+      "totalTokens": 1300
     },
     {
       "agent": "hermes",
@@ -1587,6 +1635,31 @@ exit: 0
       "totalTokens": 8800
     },
     {
+      "agent": "cake",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 100,
+      "inputTokens": 700,
+      "metadata": {
+        "lastActivity": "2026-01-02T09:00:00.000Z",
+        "messageCount": 2
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 100,
+          "inputTokens": 700,
+          "modelName": "claude-opus-4-20250514",
+          "outputTokens": 180
+        }
+      ],
+      "modelsUsed": [
+        "claude-opus-4-20250514"
+      ],
+      "outputTokens": 180,
+      "period": "gamma",
+      "totalTokens": 1000
+    },
+    {
       "agent": "hermes",
       "cacheCreationTokens": 50,
       "cacheReadTokens": 3000,
@@ -2085,6 +2158,39 @@ exit: 0
       "outputTokens": 427,
       "period": "manicode/alpha/2025-12-30T10-00-00.000Z",
       "totalTokens": 9583
+    },
+    {
+      "agent": "cake",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 700,
+      "inputTokens": 2300,
+      "metadata": {
+        "lastActivity": "2025-12-31T15:30:00.000Z",
+        "messageCount": 6
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 200,
+          "inputTokens": 800,
+          "modelName": "claude-sonnet-4-20250514",
+          "outputTokens": 250
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 500,
+          "inputTokens": 1500,
+          "modelName": "claude-haiku-4-5-20251001",
+          "outputTokens": 300
+        }
+      ],
+      "modelsUsed": [
+        "claude-sonnet-4-20250514",
+        "claude-haiku-4-5-20251001"
+      ],
+      "outputTokens": 550,
+      "period": "alpha",
+      "totalTokens": 3700
     },
     {
       "agent": "kilo",
@@ -3158,6 +3264,30 @@ exit: 0
       "totalTokens": 9590
     },
     {
+      "agent": "acai",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 100,
+      "inputTokens": 700,
+      "metadata": {
+        "lastActivity": "2026-01-02T09:00:00.000Z"
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 100,
+          "inputTokens": 700,
+          "modelName": "anthropic/claude-haiku-4-5-20251001",
+          "outputTokens": 180
+        }
+      ],
+      "modelsUsed": [
+        "anthropic/claude-haiku-4-5-20251001"
+      ],
+      "outputTokens": 180,
+      "period": "delta",
+      "totalTokens": 1000
+    },
+    {
       "agent": "kimi",
       "cacheCreationTokens": 0,
       "cacheReadTokens": 0,
@@ -3280,6 +3410,40 @@ exit: 0
       "outputTokens": 120,
       "period": "s-blank-dir",
       "totalTokens": 920
+    },
+    {
+      "agent": "cake",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "inputTokens": 700,
+      "metadata": {
+        "lastActivity": "2026-01-01T18:00:00.000Z",
+        "messageCount": 3
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "inputTokens": 400,
+          "modelName": "gpt-5",
+          "outputTokens": 80
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "cake-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "gpt-5",
+        "cake-mystery-1"
+      ],
+      "outputTokens": 150,
+      "period": "beta",
+      "totalTokens": 850
     },
     {
       "agent": "copilot",
@@ -4414,6 +4578,31 @@ exit: 0
       "totalTokens": 44
     },
     {
+      "agent": "acai",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "inputTokens": 300,
+      "metadata": {
+        "lastActivity": "2026-01-01T12:00:00.000Z"
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "acai-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "acai-mystery-1"
+      ],
+      "outputTokens": 70,
+      "period": "gamma",
+      "totalTokens": 370
+    },
+    {
       "agent": "pi",
       "cacheCreationTokens": 0,
       "cacheReadTokens": 0,
@@ -5146,19 +5335,21 @@ exit: 0
   ],
   "totals": {
     "cacheCreationTokens": 17865,
-    "cacheReadTokens": 1309200,
-    "inputTokens": 1261952,
-    "outputTokens": 54416,
-    "totalTokens": 2652927,
+    "cacheReadTokens": 1310600,
+    "inputTokens": 1269152,
+    "outputTokens": 56146,
+    "totalTokens": 2663547,
     "unpricedModels": [
       "GLM-5.3",
       "[openclaw] openclaw-mystery-1",
       "[openclaw] unknown",
       "[pi] pi-mystery-1",
       "[pi] pi-mystery-2",
+      "acai-mystery-1",
       "amp-mystery-1",
       "antigravity-model-77",
       "antigravity-mystery-1",
+      "cake-mystery-1",
       "claude-sonnet-4-20250514",
       "cline-mystery-1",
       "codebuff-mystery-1",

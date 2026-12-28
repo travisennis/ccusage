@@ -141,11 +141,26 @@ dependencies = [
 ]
 
 [[package]]
+name = "ccusage-adapter-acai"
+version = "0.0.0"
+dependencies = [
+ "ccusage-adapter-common",
+ "ccusage-core",
+ "ccusage-test-support",
+ "insta",
+ "jiff",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "ccusage-adapter-all"
 version = "0.0.0"
 dependencies = [
+ "ccusage-adapter-acai",
  "ccusage-adapter-amp",
  "ccusage-adapter-antigravity",
+ "ccusage-adapter-cake",
  "ccusage-adapter-claude",
  "ccusage-adapter-cline",
  "ccusage-adapter-codebuff",
@@ -196,6 +211,19 @@ dependencies = [
  "jiff",
  "serde_json",
  "sqlite",
+]
+
+[[package]]
+name = "ccusage-adapter-cake"
+version = "0.0.0"
+dependencies = [
+ "ccusage-adapter-common",
+ "ccusage-core",
+ "ccusage-test-support",
+ "insta",
+ "jiff",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]

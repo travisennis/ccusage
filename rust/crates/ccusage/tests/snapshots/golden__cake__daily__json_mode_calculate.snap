@@ -1,0 +1,125 @@
+---
+source: crates/ccusage/tests/golden/mod.rs
+description: COLUMNS=200 ccusage cake daily --offline --json --mode calculate
+---
+exit: 0
+--- stdout ---
+{
+  "daily": [
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 200,
+      "date": "2025-12-30",
+      "inputTokens": 800,
+      "messageCount": 2,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 200,
+          "cost": 0.006960000000000001,
+          "inputTokens": 800,
+          "modelName": "claude-sonnet-4-20250514",
+          "outputTokens": 250
+        }
+      ],
+      "modelsUsed": [
+        "claude-sonnet-4-20250514"
+      ],
+      "outputTokens": 250,
+      "totalCost": 0.006960000000000001,
+      "totalTokens": 1300
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 500,
+      "date": "2025-12-31",
+      "inputTokens": 1500,
+      "messageCount": 4,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 500,
+          "cost": 0.00355,
+          "inputTokens": 1500,
+          "modelName": "claude-haiku-4-5-20251001",
+          "outputTokens": 300
+        }
+      ],
+      "modelsUsed": [
+        "claude-haiku-4-5-20251001"
+      ],
+      "outputTokens": 300,
+      "totalCost": 0.00355,
+      "totalTokens": 2400
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "date": "2026-01-01",
+      "inputTokens": 700,
+      "messageCount": 3,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0013,
+          "inputTokens": 400,
+          "modelName": "gpt-5",
+          "outputTokens": 80
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "cake-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "gpt-5",
+        "cake-mystery-1"
+      ],
+      "outputTokens": 150,
+      "totalCost": 0.0013,
+      "totalTokens": 850
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 100,
+      "date": "2026-01-02",
+      "inputTokens": 700,
+      "messageCount": 2,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 100,
+          "cost": 0.025650000000000003,
+          "inputTokens": 700,
+          "modelName": "claude-opus-4-20250514",
+          "outputTokens": 180
+        }
+      ],
+      "modelsUsed": [
+        "claude-opus-4-20250514"
+      ],
+      "outputTokens": 180,
+      "totalCost": 0.025650000000000003,
+      "totalTokens": 1000
+    }
+  ],
+  "totals": {
+    "cacheCreationTokens": 0,
+    "cacheReadTokens": 800,
+    "inputTokens": 3700,
+    "outputTokens": 880,
+    "totalCost": 0.03746000000000001,
+    "totalTokens": 5550,
+    "unpricedModels": [
+      "cake-mystery-1"
+    ]
+  }
+}
+
+--- stderr ---

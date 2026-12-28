@@ -117,6 +117,8 @@ export default defineConfig({
 						{ text: 'Grok Build CLI', link: '/guide/grok/' },
 						{ text: 'ZCode', link: '/guide/zcode/' },
 						{ text: 'DeepSeek Harness', link: '/guide/dsh/' },
+						{ text: 'Cake', link: '/guide/cake/' },
+						{ text: 'Acai', link: '/guide/acai/' },
 						{ text: 'Source Support Q&A', link: '/guide/source-support-qa' },
 					],
 				},

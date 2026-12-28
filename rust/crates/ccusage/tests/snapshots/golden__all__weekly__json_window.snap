@@ -7,17 +7,19 @@ exit: 0
 {
   "totals": {
     "cacheCreationTokens": 9001,
-    "cacheReadTokens": 668794,
-    "inputTokens": 1070549,
-    "outputTokens": 33097,
-    "totalCost": 15.246333500000002,
-    "totalTokens": 1787423,
+    "cacheReadTokens": 669594,
+    "inputTokens": 1074749,
+    "outputTokens": 33967,
+    "totalCost": 15.651183500000004,
+    "totalTokens": 1793443,
     "unpricedModels": [
       "GLM-5.3",
       "[openclaw] openclaw-mystery-1",
       "[pi] pi-mystery-1",
+      "acai-mystery-1",
       "amp-mystery-1",
       "antigravity-mystery-1",
+      "cake-mystery-1",
       "claude-sonnet-4-20250514",
       "cline-mystery-1",
       "codebuff-mystery-1",
@@ -43,12 +45,14 @@ exit: 0
     {
       "agent": "all",
       "cacheCreationTokens": 9001,
-      "cacheReadTokens": 668794,
-      "inputTokens": 1070549,
+      "cacheReadTokens": 669594,
+      "inputTokens": 1074749,
       "metadata": {
         "agents": [
+          "acai",
           "amp",
           "antigravity",
+          "cake",
           "claude",
           "cline",
           "codebuff",
@@ -72,11 +76,11 @@ exit: 0
       "modelBreakdowns": [
         {
           "cacheCreationTokens": 1620,
-          "cacheReadTokens": 52850,
-          "cost": 4.037865,
-          "inputTokens": 10960,
+          "cacheReadTokens": 53350,
+          "cost": 4.041415000000001,
+          "inputTokens": 12460,
           "modelName": "claude-haiku-4-5-20251001",
-          "outputTokens": 4113,
+          "outputTokens": 4413,
           "storedCost": 4.007
         },
         {
@@ -128,10 +132,10 @@ exit: 0
         {
           "cacheCreationTokens": 300,
           "cacheReadTokens": 30685,
-          "cost": 0.57183625,
-          "inputTokens": 13020,
+          "cost": 0.5731362500000001,
+          "inputTokens": 13420,
           "modelName": "gpt-5",
-          "outputTokens": 2798,
+          "outputTokens": 2878,
           "storedCost": 0.53,
           "tierBreakdowns": [
             {
@@ -144,11 +148,20 @@ exit: 0
             {
               "cacheCreationTokens": 300,
               "cacheReadTokens": 30675,
-              "inputTokens": 12820,
-              "outputTokens": 2777,
+              "inputTokens": 13220,
+              "outputTokens": 2857,
               "tier": "unknown"
             }
           ]
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 300,
+          "cost": 0.4,
+          "inputTokens": 1700,
+          "modelName": "anthropic:claude-sonnet-4-20250514",
+          "outputTokens": 350,
+          "storedCost": 0.4
         },
         {
           "cacheCreationTokens": 250,
@@ -498,6 +511,15 @@ exit: 0
           "cost": 0.0,
           "inputTokens": 300,
           "missingPricing": true,
+          "modelName": "acai-mystery-1",
+          "outputTokens": 70
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
           "modelName": "amp-mystery-1",
           "outputTokens": 70
         },
@@ -508,6 +530,15 @@ exit: 0
           "inputTokens": 300,
           "missingPricing": true,
           "modelName": "antigravity-mystery-1",
+          "outputTokens": 70
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "cake-mystery-1",
           "outputTokens": 70
         },
         {
@@ -690,10 +721,13 @@ exit: 0
         "[pi] claude-sonnet-4-20250514",
         "[pi] gpt-5",
         "[pi] pi-mystery-1",
+        "acai-mystery-1",
         "amp-mystery-1",
         "anthropic/claude-sonnet-4",
         "anthropic/claude-sonnet-4.5",
+        "anthropic:claude-sonnet-4-20250514",
         "antigravity-mystery-1",
+        "cake-mystery-1",
         "claude-haiku-4-5-20251001",
         "claude-opus-4-20250514",
         "claude-opus-5",
@@ -744,10 +778,10 @@ exit: 0
         "unknown",
         "zcode-mystery-1"
       ],
-      "outputTokens": 33097,
+      "outputTokens": 33967,
       "period": "2025-12-29",
-      "totalCost": 15.246333500000002,
-      "totalTokens": 1787423
+      "totalCost": 15.651183500000004,
+      "totalTokens": 1793443
     }
   ]
 }

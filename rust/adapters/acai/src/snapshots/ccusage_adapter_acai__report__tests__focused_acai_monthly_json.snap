@@ -1,0 +1,65 @@
+---
+source: adapters/acai/src/report.rs
+expression: "SOURCE.report_json(&rows, kind)"
+---
+{
+  "monthly": [
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 200,
+      "inputTokens": 800,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 200,
+          "cost": 0.42,
+          "inputTokens": 800,
+          "modelName": "gpt-5",
+          "outputTokens": 400,
+          "storedCost": 0.42
+        }
+      ],
+      "modelsUsed": [
+        "gpt-5"
+      ],
+      "month": "2025-12",
+      "outputTokens": 400,
+      "totalCost": 0.42,
+      "totalTokens": 1500
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "inputTokens": 300,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "acai-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "acai-mystery-1"
+      ],
+      "month": "2026-01",
+      "outputTokens": 70,
+      "totalCost": 0.0,
+      "totalTokens": 370
+    }
+  ],
+  "totals": {
+    "cacheCreationTokens": 0,
+    "cacheReadTokens": 200,
+    "inputTokens": 1100,
+    "outputTokens": 470,
+    "totalCost": 0.42,
+    "totalTokens": 1870,
+    "unpricedModels": [
+      "acai-mystery-1"
+    ]
+  }
+}

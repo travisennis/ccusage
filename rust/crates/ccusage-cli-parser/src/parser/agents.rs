@@ -50,7 +50,9 @@ pub(super) fn parse_agent_command(
         | StandardAgent::Grok
         | StandardAgent::ZCode
         | StandardAgent::Cline
-        | StandardAgent::Dsh => parse_basic_agent_command(parser, shared, agent, config),
+        | StandardAgent::Dsh
+        | StandardAgent::Cake
+        | StandardAgent::Acai => parse_basic_agent_command(parser, shared, agent, config),
     }
 }
 

@@ -1,0 +1,65 @@
+---
+source: adapters/cake/src/report.rs
+expression: "SOURCE.report_json(&rows, kind)"
+---
+{
+  "daily": [
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 200,
+      "date": "2025-12-31",
+      "inputTokens": 800,
+      "messageCount": 3,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 200,
+          "cost": 0.00996,
+          "inputTokens": 800,
+          "modelName": "claude-sonnet-4-20250514",
+          "outputTokens": 400
+        }
+      ],
+      "modelsUsed": [
+        "claude-sonnet-4-20250514"
+      ],
+      "outputTokens": 400,
+      "totalCost": 0.00996,
+      "totalTokens": 1500
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "date": "2026-01-01",
+      "inputTokens": 300,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "cake-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "cake-mystery-1"
+      ],
+      "outputTokens": 70,
+      "totalCost": 0.0,
+      "totalTokens": 370
+    }
+  ],
+  "totals": {
+    "cacheCreationTokens": 0,
+    "cacheReadTokens": 200,
+    "inputTokens": 1100,
+    "outputTokens": 470,
+    "totalCost": 0.00996,
+    "totalTokens": 1870,
+    "unpricedModels": [
+      "cake-mystery-1"
+    ]
+  }
+}

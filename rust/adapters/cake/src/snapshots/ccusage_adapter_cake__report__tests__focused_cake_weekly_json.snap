@@ -1,0 +1,52 @@
+---
+source: adapters/cake/src/report.rs
+expression: "SOURCE.report_json(&rows, kind)"
+---
+{
+  "totals": {
+    "cacheCreationTokens": 0,
+    "cacheReadTokens": 200,
+    "inputTokens": 1100,
+    "outputTokens": 470,
+    "totalCost": 0.00996,
+    "totalTokens": 1870,
+    "unpricedModels": [
+      "cake-mystery-1"
+    ]
+  },
+  "weekly": [
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 200,
+      "inputTokens": 1100,
+      "messageCount": 3,
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 200,
+          "cost": 0.00996,
+          "inputTokens": 800,
+          "modelName": "claude-sonnet-4-20250514",
+          "outputTokens": 400
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "cake-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "claude-sonnet-4-20250514",
+        "cake-mystery-1"
+      ],
+      "outputTokens": 470,
+      "totalCost": 0.00996,
+      "totalTokens": 1870,
+      "week": "2025-12-29"
+    }
+  ]
+}

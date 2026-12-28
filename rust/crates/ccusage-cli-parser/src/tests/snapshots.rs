@@ -228,6 +228,14 @@ fn snapshots_representative_cli_parse_shapes() {
             "cli": cli_snapshot(parse(&["ccusage", "dsh", "weekly", "--json"])),
         }),
         json!({
+            "case": "cake daily",
+            "cli": cli_snapshot(parse(&["ccusage", "cake", "daily", "--json"])),
+        }),
+        json!({
+            "case": "acai session",
+            "cli": cli_snapshot(parse(&["ccusage", "acai", "session", "--json"])),
+        }),
+        json!({
             "case": "blocks active recent",
             "cli": cli_snapshot(parse(&[
                 "ccusage",

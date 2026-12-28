@@ -1,11 +1,11 @@
 use ccusage_adapter_common::source::UsageSource;
 
 use crate::adapter::{
-    amp, antigravity, claude, cline, codebuff, codex, copilot, droid, dsh, gemini, goose, grok,
-    hermes, kilo, kimi, openclaw, opencode, pi, qwen, zcode,
+    acai, amp, antigravity, cake, claude, cline, codebuff, codex, copilot, droid, dsh, gemini,
+    goose, grok, hermes, kilo, kimi, openclaw, opencode, pi, qwen, zcode,
 };
 
-pub(super) static SOURCES: [&dyn UsageSource; 20] = [
+pub(super) static SOURCES: [&dyn UsageSource; 22] = [
     &claude::SOURCE,
     &codex::SOURCE,
     &opencode::SOURCE,
@@ -26,6 +26,8 @@ pub(super) static SOURCES: [&dyn UsageSource; 20] = [
     &zcode::SOURCE,
     &cline::SOURCE,
     &dsh::SOURCE,
+    &cake::SOURCE,
+    &acai::SOURCE,
 ];
 
 #[cfg(test)]

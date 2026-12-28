@@ -1,0 +1,71 @@
+---
+source: adapters/acai/src/report.rs
+expression: "SOURCE.report_json(&rows, kind)"
+---
+{
+  "sessions": [
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 200,
+      "firstActivity": "2025-12-31T15:30:00.000Z",
+      "inputTokens": 800,
+      "lastActivity": "2025-12-31T15:30:00.000Z",
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 200,
+          "cost": 0.42,
+          "inputTokens": 800,
+          "modelName": "gpt-5",
+          "outputTokens": 400,
+          "storedCost": 0.42
+        }
+      ],
+      "modelsUsed": [
+        "gpt-5"
+      ],
+      "outputTokens": 400,
+      "projectPath": "alpha",
+      "sessionId": "session-a",
+      "totalCost": 0.42,
+      "totalTokens": 1500
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "firstActivity": "2026-01-01T12:00:00.000Z",
+      "inputTokens": 300,
+      "lastActivity": "2026-01-01T12:00:00.000Z",
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "acai-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "acai-mystery-1"
+      ],
+      "outputTokens": 70,
+      "projectPath": "beta",
+      "sessionId": "session-b",
+      "totalCost": 0.0,
+      "totalTokens": 370
+    }
+  ],
+  "totals": {
+    "cacheCreationTokens": 0,
+    "cacheReadTokens": 200,
+    "inputTokens": 1100,
+    "outputTokens": 470,
+    "totalCost": 0.42,
+    "totalTokens": 1870,
+    "unpricedModels": [
+      "acai-mystery-1"
+    ]
+  }
+}

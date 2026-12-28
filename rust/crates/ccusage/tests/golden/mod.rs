@@ -1,6 +1,8 @@
+pub(crate) mod acai;
 pub(crate) mod all;
 pub(crate) mod amp;
 pub(crate) mod antigravity;
+pub(crate) mod cake;
 pub(crate) mod claude;
 pub(crate) mod cline;
 pub(crate) mod codebuff;

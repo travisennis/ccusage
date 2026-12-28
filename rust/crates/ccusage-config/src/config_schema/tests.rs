@@ -251,7 +251,9 @@ fn generated_schema_keeps_legacy_root_definition_shape() {
         "ccusage-config",
         &[
             "$schema",
+            "acai",
             "amp",
+            "cake",
             "claude",
             "cline",
             "codebuff",

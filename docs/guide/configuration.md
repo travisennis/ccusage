@@ -58,6 +58,8 @@ export COPILOT_HOME="$HOME/.copilot"
 export COPILOT_OTEL_FILE_EXPORTER_PATH="$COPILOT_HOME/otel/copilot-otel.jsonl"
 export ZCODE_HOME="$HOME/.zcode"
 export DSH_HOME="$HOME/.dsh"
+export CAKE_DATA_DIR="$HOME/.cache/cake"
+export ACAI_DATA_DIR="$HOME/.acai"
 ```
 
 Use comma-separated directories when you want reports to combine multiple profiles or archives:
@@ -68,6 +70,8 @@ export GEMINI_DATA_DIR="$HOME/.gemini/tmp,/backup/gemini/tmp"
 export OPENCODE_DATA_DIR="$HOME/.local/share/opencode,/archive/opencode"
 export CLINE_DATA_DIR="$HOME/.cline,/archive/cline"
 export KILO_DATA_DIR="$HOME/.local/share/kilo,/backup/kilo"
+export CAKE_DATA_DIR="$HOME/.cache/cake,/archive/cake"
+export ACAI_DATA_DIR="$HOME/.acai,/archive/acai"
 ```
 
 2. **Create a configuration file** for your preferences:
@@ -115,7 +119,7 @@ For individual developers working on multiple projects, in `~/.config/claude/ccu
 
 ### Multiple Sources
 
-Configure Claude Code, Codex, OpenCode, Amp, Droid, Codebuff, Cline, Hermes Agent, pi-agent, Goose, OpenClaw, Kilo, Kimi, Qwen, GitHub Copilot CLI, Gemini CLI, Antigravity, Grok Build CLI, ZCode, and DeepSeek Harness separately with data source namespaces in `~/.config/claude/ccusage.json`:
+Configure Claude Code, Codex, OpenCode, Amp, Droid, Codebuff, Cline, Hermes Agent, pi-agent, Goose, OpenClaw, Kilo, Kimi, Qwen, GitHub Copilot CLI, Gemini CLI, Antigravity, Grok Build CLI, ZCode, DeepSeek Harness, Cake, and Acai separately with data source namespaces in `~/.config/claude/ccusage.json`:
 
 ```json
 {

@@ -58,12 +58,16 @@ exit: 0
 │            │ - ZCode              │ - GLM-5.2                 │        250 │        75 │       $0.00 │
 │            │                      │ - opus-4                  │            │           │             │
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
-│ 2025-12-30 │ All                  │                           │     55,826 │    10,170 │       $5.69 │
+│ 2025-12-30 │ All                  │                           │     57,426 │    10,670 │       $5.94 │
+├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│            │ - Acai               │ - gpt-5                   │        800 │       250 │       $0.25 │
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │            │ - Amp                │ - sonnet-4                │      1,000 │       200 │       $0.01 │
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │            │ - Antigravity        │ - gemini-3-pro            │      1,005 │       201 │       $0.01 │
 │            │                      │ - gpt-5                   │            │           │             │
+├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│            │ - Cake               │ - sonnet-4                │        800 │       250 │       $0.01 │
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │            │ - Claude             │ - haiku-4-5               │      1,550 │     1,020 │       $0.15 │
 │            │                      │ - opus-4                  │            │           │             │
@@ -121,7 +125,9 @@ exit: 0
 │            │                      │ - GLM-5.3                 │            │           │             │
 │            │                      │ - sonnet-4                │            │           │             │
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
-│ 2025-12-31 │ All                  │                           │     65,234 │    18,184 │      $11.65 │
+│ 2025-12-31 │ All                  │                           │     68,434 │    18,834 │      $12.05 │
+├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│            │ - Acai               │ - anthropic:claude-sonne… │      1,700 │       350 │       $0.40 │
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │            │ - Amp                │ - gpt-5                   │      2,300 │       700 │       $0.01 │
 │            │                      │ - haiku-4-5               │            │           │             │
@@ -130,6 +136,8 @@ exit: 0
 │            │                      │ - gemini-3.5-flash-high   │            │           │             │
 │            │                      │ - haiku-4-5               │            │           │             │
 │            │                      │ - sonnet-4                │            │           │             │
+├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│            │ - Cake               │ - haiku-4-5               │      1,500 │       300 │       $0.00 │
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │            │ - Claude             │ - haiku-4-5               │      6,900 │     1,425 │       $0.21 │
 │            │                      │ - opus-4                  │            │           │             │
@@ -205,7 +213,9 @@ exit: 0
 │            │                      │ - GLM-5.3-Flash           │            │           │             │
 │            │                      │ - sonnet-4                │            │           │             │
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
-│ 2026-01-01 │ All                  │                           │  1,004,815 │    14,793 │       $3.59 │
+│ 2026-01-01 │ All                  │                           │  1,005,815 │    15,013 │       $3.60 │
+├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│            │ - Acai               │ - acai-mystery-1          │        300 │        70 │       $0.00 │
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │            │ - Amp                │ - amp-mystery-1           │        900 │       170 │       $0.00 │
 │            │                      │ - gpt-5                   │            │           │             │
@@ -217,6 +227,9 @@ exit: 0
 │            │                      │ - gpt-5                   │            │           │             │
 │            │                      │ - haiku-4-5               │            │           │             │
 │            │                      │ - sonnet-4                │            │           │             │
+├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│            │ - Cake               │ - cake-mystery-1          │        700 │       150 │       $0.00 │
+│            │                      │ - gpt-5                   │            │           │             │
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │            │ - Claude             │ - mystery-model-9000      │      3,607 │       724 │       $0.54 │
 │            │                      │ - opus-4                  │            │           │             │
@@ -308,7 +321,9 @@ exit: 0
 │            │                      │ - haiku-4-5               │            │           │             │
 │            │                      │ - zcode-mystery-1         │            │           │             │
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
-│ 2026-01-02 │ All                  │                           │    126,958 │     9,000 │       $3.24 │
+│ 2026-01-02 │ All                  │                           │    128,358 │     9,360 │       $3.26 │
+├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│            │ - Acai               │ - haiku-4-5               │        700 │       180 │       $0.00 │
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │            │ - Amp                │ - amp-mystery-1           │        800 │       300 │       $0.00 │
 │            │                      │ - sonnet-4                │            │           │             │
@@ -316,6 +331,8 @@ exit: 0
 │            │ - Antigravity        │ - gemini-3.6-flash-high   │        700 │       123 │       $0.01 │
 │            │                      │ - model_placeholder_m499  │            │           │             │
 │            │                      │ - sonnet-4                │            │           │             │
+├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│            │ - Cake               │ - opus-4                  │        700 │       180 │       $0.03 │
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │            │ - Claude             │ - opus-4                  │      1,150 │       950 │       $0.06 │
 │            │                      │ - opus-5-fast             │            │           │             │
@@ -390,7 +407,7 @@ exit: 0
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │            │ - Kimi               │ - kimi-for-coding         │      1,000 │       500 │       $0.00 │
 ├────────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
-│ Total      │                      │                           │  1,261,327 │    54,314 │      $28.00 │
+│ Total      │                      │                           │  1,268,527 │    56,044 │      $28.69 │
 └────────────┴──────────────────────┴───────────────────────────┴────────────┴───────────┴─────────────┘
 
 --- stderr ---
@@ -399,9 +416,11 @@ WARN  Missing embedded pricing for [openclaw] openclaw-mystery-1; cost excludes 
 WARN  Missing embedded pricing for [openclaw] unknown; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for [pi] pi-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for [pi] pi-mystery-2; cost excludes this model. Run without --offline or update ccusage after pricing is added.
+WARN  Missing embedded pricing for acai-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for amp-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for antigravity-model-77; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for antigravity-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
+WARN  Missing embedded pricing for cake-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for claude-sonnet-4-20250514; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for cline-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for codebuff-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.

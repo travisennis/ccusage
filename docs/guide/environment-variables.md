@@ -31,6 +31,8 @@ ccusage detects supported data source files from conventional locations by defau
 | `GROK_HOME`                       | Grok Build CLI         | `~/.grok`                                                |
 | `ZCODE_HOME`                      | ZCode                  | `~/.zcode`                                               |
 | `DSH_HOME`                        | DeepSeek Harness       | `~/.dsh`                                                 |
+| `CAKE_DATA_DIR`                   | Cake                   | `~/.cache/cake`                                          |
+| `ACAI_DATA_DIR`                   | Acai                   | `~/.acai`                                                |
 
 Example:
 
@@ -55,6 +57,8 @@ export ANTIGRAVITY_DATA_DIR="/path/to/antigravity,/archive/antigravity"
 export GROK_HOME="/path/to/grok-home"
 export ZCODE_HOME="/path/to/zcode-home,/archive/zcode-home"
 export DSH_HOME="/path/to/dsh-home,/archive/dsh-home"
+export CAKE_DATA_DIR="/path/to/cake,/archive/cake"
+export ACAI_DATA_DIR="/path/to/acai,/archive/acai"
 ccusage daily
 ```
 
@@ -197,7 +201,7 @@ The data directory variables replace a source's default locations, except `ORCA_
 To see which environment variables are set:
 
 ```bash
-env | grep -E "CLAUDE|CODEX|OPENCODE|AMP|DROID|CODEBUFF|CLINE|HERMES|PI_AGENT|GOOSE|OPENCLAW|KILO|KIMI|QWEN|COPILOT|GEMINI|ANTIGRAVITY|ORCA_USER_DATA_PATH|T3CODE_HOME|GROK|ZCODE|DSH|CCUSAGE_INDEX_DIR|LOG_LEVEL"
+env | grep -E "CLAUDE|CODEX|OPENCODE|AMP|DROID|CODEBUFF|CLINE|HERMES|PI_AGENT|GOOSE|OPENCLAW|KILO|KIMI|QWEN|COPILOT|GEMINI|ANTIGRAVITY|ORCA_USER_DATA_PATH|T3CODE_HOME|GROK|ZCODE|DSH|CAKE|ACAI|CCUSAGE_INDEX_DIR|LOG_LEVEL"
 ```
 
 ## Related Documentation

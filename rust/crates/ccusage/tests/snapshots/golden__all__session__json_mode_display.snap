@@ -768,6 +768,32 @@ exit: 0
       "totalTokens": 19457
     },
     {
+      "agent": "acai",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 300,
+      "inputTokens": 1700,
+      "metadata": {
+        "lastActivity": "2025-12-31T15:30:00.000Z"
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 300,
+          "cost": 0.4,
+          "inputTokens": 1700,
+          "modelName": "anthropic:claude-sonnet-4-20250514",
+          "outputTokens": 350
+        }
+      ],
+      "modelsUsed": [
+        "anthropic:claude-sonnet-4-20250514"
+      ],
+      "outputTokens": 350,
+      "period": "beta",
+      "totalCost": 0.4,
+      "totalTokens": 2400
+    },
+    {
       "agent": "opencode",
       "cacheCreationTokens": 100,
       "cacheReadTokens": 900,
@@ -871,6 +897,32 @@ exit: 0
       "period": "p-cost-only",
       "totalCost": 0.3,
       "totalTokens": 0
+    },
+    {
+      "agent": "acai",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 200,
+      "inputTokens": 800,
+      "metadata": {
+        "lastActivity": "2025-12-30T10:00:00.000Z"
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 200,
+          "cost": 0.25,
+          "inputTokens": 800,
+          "modelName": "gpt-5",
+          "outputTokens": 250
+        }
+      ],
+      "modelsUsed": [
+        "gpt-5"
+      ],
+      "outputTokens": 250,
+      "period": "alpha",
+      "totalCost": 0.25,
+      "totalTokens": 1300
     },
     {
       "agent": "hermes",
@@ -2049,6 +2101,42 @@ exit: 0
       "totalTokens": 5364
     },
     {
+      "agent": "cake",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 700,
+      "inputTokens": 2300,
+      "metadata": {
+        "lastActivity": "2025-12-31T15:30:00.000Z",
+        "messageCount": 6
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 200,
+          "cost": 0.0,
+          "inputTokens": 800,
+          "modelName": "claude-sonnet-4-20250514",
+          "outputTokens": 250
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 500,
+          "cost": 0.0,
+          "inputTokens": 1500,
+          "modelName": "claude-haiku-4-5-20251001",
+          "outputTokens": 300
+        }
+      ],
+      "modelsUsed": [
+        "claude-sonnet-4-20250514",
+        "claude-haiku-4-5-20251001"
+      ],
+      "outputTokens": 550,
+      "period": "alpha",
+      "totalCost": 0,
+      "totalTokens": 3700
+    },
+    {
       "agent": "qwen",
       "cacheCreationTokens": 0,
       "cacheReadTokens": 0,
@@ -2241,6 +2329,42 @@ exit: 0
       "period": "bbbb2222-session-jsonl",
       "totalCost": 0,
       "totalTokens": 3160
+    },
+    {
+      "agent": "cake",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "inputTokens": 700,
+      "metadata": {
+        "lastActivity": "2026-01-01T18:00:00.000Z",
+        "messageCount": 3
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 400,
+          "modelName": "gpt-5",
+          "outputTokens": 80
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "modelName": "cake-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "gpt-5",
+        "cake-mystery-1"
+      ],
+      "outputTokens": 150,
+      "period": "beta",
+      "totalCost": 0,
+      "totalTokens": 850
     },
     {
       "agent": "droid",
@@ -2517,6 +2641,32 @@ exit: 0
       "totalTokens": 345
     },
     {
+      "agent": "acai",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 100,
+      "inputTokens": 700,
+      "metadata": {
+        "lastActivity": "2026-01-02T09:00:00.000Z"
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 100,
+          "cost": 0.0,
+          "inputTokens": 700,
+          "modelName": "anthropic/claude-haiku-4-5-20251001",
+          "outputTokens": 180
+        }
+      ],
+      "modelsUsed": [
+        "anthropic/claude-haiku-4-5-20251001"
+      ],
+      "outputTokens": 180,
+      "period": "delta",
+      "totalCost": 0,
+      "totalTokens": 1000
+    },
+    {
       "agent": "gemini",
       "cacheCreationTokens": 0,
       "cacheReadTokens": 700,
@@ -2690,6 +2840,59 @@ exit: 0
       "period": "fork-beta",
       "totalCost": 0,
       "totalTokens": 5410
+    },
+    {
+      "agent": "acai",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "inputTokens": 300,
+      "metadata": {
+        "lastActivity": "2026-01-01T12:00:00.000Z"
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "modelName": "acai-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "acai-mystery-1"
+      ],
+      "outputTokens": 70,
+      "period": "gamma",
+      "totalCost": 0,
+      "totalTokens": 370
+    },
+    {
+      "agent": "cake",
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 100,
+      "inputTokens": 700,
+      "metadata": {
+        "lastActivity": "2026-01-02T09:00:00.000Z",
+        "messageCount": 2
+      },
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 100,
+          "cost": 0.0,
+          "inputTokens": 700,
+          "modelName": "claude-opus-4-20250514",
+          "outputTokens": 180
+        }
+      ],
+      "modelsUsed": [
+        "claude-opus-4-20250514"
+      ],
+      "outputTokens": 180,
+      "period": "gamma",
+      "totalCost": 0,
+      "totalTokens": 1000
     },
     {
       "agent": "openclaw",
@@ -5549,11 +5752,11 @@ exit: 0
   ],
   "totals": {
     "cacheCreationTokens": 17865,
-    "cacheReadTokens": 1309200,
-    "inputTokens": 1261952,
-    "outputTokens": 54416,
-    "totalCost": 24.133300000000002,
-    "totalTokens": 2652927
+    "cacheReadTokens": 1310600,
+    "inputTokens": 1269152,
+    "outputTokens": 56146,
+    "totalCost": 24.7833,
+    "totalTokens": 2663547
   }
 }
 

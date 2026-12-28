@@ -7,19 +7,21 @@ exit: 0
 {
   "totals": {
     "cacheCreationTokens": 17765,
-    "cacheReadTokens": 1308300,
-    "inputTokens": 1261327,
-    "outputTokens": 54314,
-    "totalTokens": 2651180,
+    "cacheReadTokens": 1309700,
+    "inputTokens": 1268527,
+    "outputTokens": 56044,
+    "totalTokens": 2661800,
     "unpricedModels": [
       "GLM-5.3",
       "[openclaw] openclaw-mystery-1",
       "[openclaw] unknown",
       "[pi] pi-mystery-1",
       "[pi] pi-mystery-2",
+      "acai-mystery-1",
       "amp-mystery-1",
       "antigravity-model-77",
       "antigravity-mystery-1",
+      "cake-mystery-1",
       "claude-sonnet-4-20250514",
       "cline-mystery-1",
       "codebuff-mystery-1",
@@ -219,12 +221,14 @@ exit: 0
     {
       "agent": "all",
       "cacheCreationTokens": 16501,
-      "cacheReadTokens": 1305207,
-      "inputTokens": 1252833,
+      "cacheReadTokens": 1306607,
+      "inputTokens": 1260033,
       "metadata": {
         "agents": [
+          "acai",
           "amp",
           "antigravity",
+          "cake",
           "claude",
           "cline",
           "codebuff",
@@ -248,10 +252,10 @@ exit: 0
       "modelBreakdowns": [
         {
           "cacheCreationTokens": 1670,
-          "cacheReadTokens": 58950,
-          "inputTokens": 11943,
+          "cacheReadTokens": 59450,
+          "inputTokens": 13443,
           "modelName": "claude-haiku-4-5-20251001",
-          "outputTokens": 4455
+          "outputTokens": 4755
         },
         {
           "cacheCreationTokens": 601,
@@ -263,19 +267,19 @@ exit: 0
         {
           "cacheCreation1hTokens": 1000,
           "cacheCreationTokens": 6440,
-          "cacheReadTokens": 106720,
-          "inputTokens": 30748,
+          "cacheReadTokens": 106920,
+          "inputTokens": 31548,
           "missingPricing": true,
           "modelName": "claude-sonnet-4-20250514",
-          "outputTokens": 8677
+          "outputTokens": 8927
         },
         {
           "cacheCreation1hTokens": 400,
           "cacheCreationTokens": 1400,
-          "cacheReadTokens": 38050,
-          "inputTokens": 15944,
+          "cacheReadTokens": 38150,
+          "inputTokens": 16644,
           "modelName": "claude-opus-4-20250514",
-          "outputTokens": 4049
+          "outputTokens": 4229
         },
         {
           "cacheCreationTokens": 200,
@@ -292,6 +296,29 @@ exit: 0
           "outputTokens": 2740
         },
         {
+          "cacheCreationTokens": 300,
+          "cacheReadTokens": 33635,
+          "inputTokens": 37806,
+          "modelName": "gpt-5",
+          "outputTokens": 6019,
+          "tierBreakdowns": [
+            {
+              "cacheCreationTokens": 0,
+              "cacheReadTokens": 10,
+              "inputTokens": 200,
+              "outputTokens": 21,
+              "tier": "standard"
+            },
+            {
+              "cacheCreationTokens": 300,
+              "cacheReadTokens": 33625,
+              "inputTokens": 37606,
+              "outputTokens": 5998,
+              "tier": "unknown"
+            }
+          ]
+        },
+        {
           "cacheCreationTokens": 0,
           "cacheReadTokens": 1000,
           "inputTokens": 2430,
@@ -304,29 +331,6 @@ exit: 0
           "inputTokens": 2600,
           "modelName": "[openclaw] claude-sonnet-4-20250514",
           "outputTokens": 500
-        },
-        {
-          "cacheCreationTokens": 300,
-          "cacheReadTokens": 33435,
-          "inputTokens": 36606,
-          "modelName": "gpt-5",
-          "outputTokens": 5689,
-          "tierBreakdowns": [
-            {
-              "cacheCreationTokens": 0,
-              "cacheReadTokens": 10,
-              "inputTokens": 200,
-              "outputTokens": 21,
-              "tier": "standard"
-            },
-            {
-              "cacheCreationTokens": 300,
-              "cacheReadTokens": 33425,
-              "inputTokens": 36406,
-              "outputTokens": 5668,
-              "tier": "unknown"
-            }
-          ]
         },
         {
           "cacheCreationTokens": 0,
@@ -387,6 +391,13 @@ exit: 0
           "inputTokens": 830,
           "modelName": "[pi] gpt-5",
           "outputTokens": 303
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 300,
+          "inputTokens": 1700,
+          "modelName": "anthropic:claude-sonnet-4-20250514",
+          "outputTokens": 350
         },
         {
           "cacheCreationTokens": 0,
@@ -580,6 +591,13 @@ exit: 0
         },
         {
           "cacheCreationTokens": 0,
+          "cacheReadTokens": 100,
+          "inputTokens": 700,
+          "modelName": "anthropic/claude-haiku-4-5-20251001",
+          "outputTokens": 180
+        },
+        {
+          "cacheCreationTokens": 0,
           "cacheReadTokens": 633,
           "inputTokens": 2243,
           "modelName": "gemini-2.5-flash",
@@ -705,6 +723,14 @@ exit: 0
           "outputTokens": 20
         },
         {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "acai-mystery-1",
+          "outputTokens": 70
+        },
+        {
           "cacheCreationTokens": 50,
           "cacheReadTokens": 6000,
           "inputTokens": 1100,
@@ -727,6 +753,14 @@ exit: 0
           "missingPricing": true,
           "modelName": "model_placeholder_m499",
           "outputTokens": 15
+        },
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "cake-mystery-1",
+          "outputTokens": 70
         },
         {
           "cacheCreationTokens": 0,
@@ -900,10 +934,14 @@ exit: 0
         "[pi] claude-sonnet-4-20250514",
         "[pi] gpt-5",
         "[pi] pi-mystery-1",
+        "acai-mystery-1",
         "amp-mystery-1",
+        "anthropic/claude-haiku-4-5-20251001",
         "anthropic/claude-sonnet-4",
         "anthropic/claude-sonnet-4.5",
+        "anthropic:claude-sonnet-4-20250514",
         "antigravity-mystery-1",
+        "cake-mystery-1",
         "claude-haiku-4-5-20251001",
         "claude-haiku-4.5",
         "claude-opus-4-20250514",
@@ -965,9 +1003,9 @@ exit: 0
         "unknown",
         "zcode-mystery-1"
       ],
-      "outputTokens": 52147,
+      "outputTokens": 53877,
       "period": "2025-12-29",
-      "totalTokens": 2636132
+      "totalTokens": 2646752
     },
     {
       "agent": "all",

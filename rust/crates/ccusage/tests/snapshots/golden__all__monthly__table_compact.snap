@@ -11,7 +11,10 @@ exit: 0
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - ZCode              │ - gpt-5                   │         11 │         7 │       $0.00 │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
-│ 2025-12  │ All                  │                           │    128,543 │    30,014 │      $21.17 │
+│ 2025-12  │ All                  │                           │    133,343 │    31,164 │      $21.83 │
+├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│          │ - Acai               │ - anthropic:claude-sonne… │      2,500 │       600 │       $0.65 │
+│          │                      │ - gpt-5                   │            │           │             │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - Amp                │ - gpt-5                   │      3,400 │       950 │       $0.02 │
 │          │                      │ - haiku-4-5               │            │           │             │
@@ -22,6 +25,9 @@ exit: 0
 │          │                      │ - gemini-3.5-flash-high   │            │           │             │
 │          │                      │ - gpt-5                   │            │           │             │
 │          │                      │ - haiku-4-5               │            │           │             │
+│          │                      │ - sonnet-4                │            │           │             │
+├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│          │ - Cake               │ - haiku-4-5               │      2,300 │       550 │       $0.01 │
 │          │                      │ - sonnet-4                │            │           │             │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - Claude             │ - haiku-4-5               │      8,550 │     2,495 │       $0.36 │
@@ -125,7 +131,10 @@ exit: 0
 │          │                      │ - opus-4                  │            │           │             │
 │          │                      │ - sonnet-4                │            │           │             │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
-│ 2026-01  │ All                  │                           │  1,131,773 │    23,793 │       $6.83 │
+│ 2026-01  │ All                  │                           │  1,134,173 │    24,373 │       $6.86 │
+├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│          │ - Acai               │ - acai-mystery-1          │      1,000 │       250 │       $0.00 │
+│          │                      │ - haiku-4-5               │            │           │             │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - Amp                │ - amp-mystery-1           │      1,700 │       470 │       $0.00 │
 │          │                      │ - gpt-5                   │            │           │             │
@@ -138,6 +147,10 @@ exit: 0
 │          │                      │ - haiku-4-5               │            │           │             │
 │          │                      │ - model_placeholder_m499  │            │           │             │
 │          │                      │ - sonnet-4                │            │           │             │
+├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
+│          │ - Cake               │ - cake-mystery-1          │      1,400 │       330 │       $0.03 │
+│          │                      │ - gpt-5                   │            │           │             │
+│          │                      │ - opus-4                  │            │           │             │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - Claude             │ - mystery-model-9000      │      4,757 │     1,674 │       $0.60 │
 │          │                      │ - opus-4                  │            │           │             │
@@ -257,7 +270,7 @@ exit: 0
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
 │          │ - Kimi               │ - kimi-for-coding         │      1,000 │       500 │       $0.00 │
 ├──────────┼──────────────────────┼───────────────────────────┼────────────┼───────────┼─────────────┤
-│ Total    │                      │                           │  1,261,327 │    54,314 │      $28.00 │
+│ Total    │                      │                           │  1,268,527 │    56,044 │      $28.69 │
 └──────────┴──────────────────────┴───────────────────────────┴────────────┴───────────┴─────────────┘
 
 --- stderr ---
@@ -266,9 +279,11 @@ WARN  Missing embedded pricing for [openclaw] openclaw-mystery-1; cost excludes 
 WARN  Missing embedded pricing for [openclaw] unknown; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for [pi] pi-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for [pi] pi-mystery-2; cost excludes this model. Run without --offline or update ccusage after pricing is added.
+WARN  Missing embedded pricing for acai-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for amp-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for antigravity-model-77; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for antigravity-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
+WARN  Missing embedded pricing for cake-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for claude-sonnet-4-20250514; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for cline-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.
 WARN  Missing embedded pricing for codebuff-mystery-1; cost excludes this model. Run without --offline or update ccusage after pricing is added.

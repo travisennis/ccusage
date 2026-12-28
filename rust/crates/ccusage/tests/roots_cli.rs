@@ -64,6 +64,22 @@ fn a_file_linked_from_another_root_is_counted_once_in_either_order() {
 {"type":"request/header","seq":1,"time":1767312000000,"data":{"header":{"config":{"model":"deepseek-v4-pro"}},"reason":"initial"}}
 {"type":"assistant/message","seq":2,"time":1767312001000,"data":{"turn":1,"step":1,"message":{"role":"assistant","content":[]},"usage":{"inputTokens":100,"outputTokens":50,"totalTokens":150}}}"#,
         ),
+        (
+            "cake",
+            "CAKE_DATA_DIR",
+            "session-telemetry/sample.ndjson",
+            concat!(
+                r#"{"type":"telemetry_init","session_id":"s","invocation_id":"i","model":"gpt-5"}"#,
+                "\n",
+                r#"{"type":"session_summary","session_id":"s","invocation_id":"i","timestamp":"2026-05-01T01:02:03Z","usage":{"input_tokens":100,"output_tokens":50,"total_tokens":150}}"#,
+            ),
+        ),
+        (
+            "acai",
+            "ACAI_DATA_DIR",
+            "sessions/session-sample.json",
+            r#"{"sessionId":"s","modelId":"gpt-5","updatedAt":"2026-05-01T01:02:03Z","tokenUsage":{"total":{"inputTokens":100,"outputTokens":50,"totalTokens":150}}}"#,
+        ),
     ] {
         let fixture = Fixture::new();
         let real = fixture.create_dir_all("real");

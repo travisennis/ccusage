@@ -210,6 +210,14 @@
 			{
 				"name": "dsh",
 				"description": "Show DeepSeek Harness usage commands"
+			},
+			{
+				"name": "cake",
+				"description": "Show Cake usage commands"
+			},
+			{
+				"name": "acai",
+				"description": "Show Acai usage commands"
 			}
 		]
 	},
@@ -1047,6 +1055,80 @@
 			"path": ["dsh", "session"],
 			"description": "Show DeepSeek Harness usage grouped by session",
 			"usage": "ccusage dsh session <OPTIONS>",
+			"options": "agent_session_options"
+		},
+		{
+			"path": ["cake"],
+			"description": "Usage reports for cake.",
+			"usage": "ccusage cake <COMMANDS>",
+			"commands": [
+				{
+					"name": "daily",
+					"description": "Show Cake usage grouped by date"
+				},
+				{
+					"name": "monthly",
+					"description": "Show Cake usage grouped by month"
+				},
+				{
+					"name": "session",
+					"description": "Show Cake usage grouped by session"
+				}
+			]
+		},
+		{
+			"path": ["cake", "daily"],
+			"description": "Show Cake usage grouped by date",
+			"usage": "ccusage cake daily <OPTIONS>",
+			"options": "agent_period_options"
+		},
+		{
+			"path": ["cake", "monthly"],
+			"description": "Show Cake usage grouped by month",
+			"usage": "ccusage cake monthly <OPTIONS>",
+			"options": "agent_period_options"
+		},
+		{
+			"path": ["cake", "session"],
+			"description": "Show Cake usage grouped by session",
+			"usage": "ccusage cake session <OPTIONS>",
+			"options": "agent_session_options"
+		},
+		{
+			"path": ["acai"],
+			"description": "Usage reports for acai.",
+			"usage": "ccusage acai <COMMANDS>",
+			"commands": [
+				{
+					"name": "daily",
+					"description": "Show Acai usage grouped by date"
+				},
+				{
+					"name": "monthly",
+					"description": "Show Acai usage grouped by month"
+				},
+				{
+					"name": "session",
+					"description": "Show Acai usage grouped by session"
+				}
+			]
+		},
+		{
+			"path": ["acai", "daily"],
+			"description": "Show Acai usage grouped by date",
+			"usage": "ccusage acai daily <OPTIONS>",
+			"options": "agent_period_options"
+		},
+		{
+			"path": ["acai", "monthly"],
+			"description": "Show Acai usage grouped by month",
+			"usage": "ccusage acai monthly <OPTIONS>",
+			"options": "agent_period_options"
+		},
+		{
+			"path": ["acai", "session"],
+			"description": "Show Acai usage grouped by session",
+			"usage": "ccusage acai session <OPTIONS>",
 			"options": "agent_session_options"
 		}
 	]

@@ -1,0 +1,126 @@
+---
+source: crates/ccusage/tests/golden/mod.rs
+description: COLUMNS=200 ccusage acai session --offline --json --timezone Asia/Tokyo
+---
+exit: 0
+--- stdout ---
+{
+  "sessions": [
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 300,
+      "firstActivity": "2025-12-31T15:30:00.000Z",
+      "inputTokens": 1700,
+      "lastActivity": "2025-12-31T15:30:00.000Z",
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 300,
+          "cost": 0.4,
+          "inputTokens": 1700,
+          "modelName": "anthropic:claude-sonnet-4-20250514",
+          "outputTokens": 350,
+          "storedCost": 0.4
+        }
+      ],
+      "modelsUsed": [
+        "anthropic:claude-sonnet-4-20250514"
+      ],
+      "outputTokens": 350,
+      "projectPath": "/work/beta",
+      "sessionId": "beta",
+      "totalCost": 0.4,
+      "totalTokens": 2400
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 200,
+      "firstActivity": "2025-12-30T10:00:00.000Z",
+      "inputTokens": 800,
+      "lastActivity": "2025-12-30T10:00:00.000Z",
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 200,
+          "cost": 0.25,
+          "inputTokens": 800,
+          "modelName": "gpt-5",
+          "outputTokens": 250,
+          "storedCost": 0.25
+        }
+      ],
+      "modelsUsed": [
+        "gpt-5"
+      ],
+      "outputTokens": 250,
+      "projectPath": "/work/alpha",
+      "sessionId": "alpha",
+      "totalCost": 0.25,
+      "totalTokens": 1300
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 100,
+      "firstActivity": "2026-01-02T09:00:00.000Z",
+      "inputTokens": 700,
+      "lastActivity": "2026-01-02T09:00:00.000Z",
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 100,
+          "cost": 0.0017100000000000001,
+          "inputTokens": 700,
+          "modelName": "anthropic/claude-haiku-4-5-20251001",
+          "outputTokens": 180
+        }
+      ],
+      "modelsUsed": [
+        "anthropic/claude-haiku-4-5-20251001"
+      ],
+      "outputTokens": 180,
+      "projectPath": "/work/delta",
+      "sessionId": "delta",
+      "totalCost": 0.0017100000000000001,
+      "totalTokens": 1000
+    },
+    {
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 0,
+      "firstActivity": "2026-01-01T12:00:00.000Z",
+      "inputTokens": 300,
+      "lastActivity": "2026-01-01T12:00:00.000Z",
+      "modelBreakdowns": [
+        {
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 0,
+          "cost": 0.0,
+          "inputTokens": 300,
+          "missingPricing": true,
+          "modelName": "acai-mystery-1",
+          "outputTokens": 70
+        }
+      ],
+      "modelsUsed": [
+        "acai-mystery-1"
+      ],
+      "outputTokens": 70,
+      "projectPath": "acai",
+      "sessionId": "gamma",
+      "totalCost": 0.0,
+      "totalTokens": 370
+    }
+  ],
+  "totals": {
+    "cacheCreationTokens": 0,
+    "cacheReadTokens": 600,
+    "inputTokens": 3500,
+    "outputTokens": 850,
+    "totalCost": 0.65171,
+    "totalTokens": 5070,
+    "unpricedModels": [
+      "acai-mystery-1"
+    ]
+  }
+}
+
+--- stderr ---

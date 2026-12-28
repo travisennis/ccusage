@@ -530,8 +530,10 @@ fn text(value: impl Into<String>) -> sqlite::Value {
     sqlite::Value::String(value.into())
 }
 
+mod acai;
 mod amp;
 mod antigravity;
+mod cake;
 mod cline;
 mod codebuff;
 mod droid;
